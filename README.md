@@ -2,7 +2,7 @@
 
 Rent a dedicated Mac mini or Mac Studio by the day or month: live stock, prices, order links.
 
-[MacRental](https://macrental.eu/) rents dedicated physical Macs (Mac mini and Mac Studio) for remote use: one Mac per customer, full administrator access over SSH and Screen Sharing, online within 5 minutes of payment. The Macs are hosted in Prague, Czech Republic.
+[MacRental](https://macrental.eu/) rents dedicated physical Macs (Mac mini and Mac Studio) for remote use: one Mac per customer, full administrator access over SSH and Screen Sharing, with a setup target of 5 minutes after payment. One Mac is guaranteed within 60 minutes or you get one day free; a linked set is cabled by hand, with a target of 3 hours and no such guarantee. The Macs are hosted in a data centre in Prague, Czech Republic.
 
 This repository documents the hosted MCP server. There is nothing to install: it is a remote server you connect to over a URL.
 
