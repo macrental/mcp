@@ -25,25 +25,11 @@ Call `list_macs` for the models, prices in EUR and live availability, then `get_
 
 ## Connect
 
-**Claude Code**
+Any MCP client that supports Streamable HTTP can use the endpoint above. In Claude Code:
 
 ```bash
 claude mcp add --transport http macrental https://macrental.eu/mcp
 ```
-
-**`mcp.json`** (Cursor, VS Code, and other clients that read this format)
-
-```json
-{
-  "mcpServers": {
-    "macrental": {
-      "url": "https://macrental.eu/mcp"
-    }
-  }
-}
-```
-
-**Claude.ai / ChatGPT**: add the URL under Settings, Connectors.
 
 ## Customer server
 
