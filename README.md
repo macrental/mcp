@@ -4,7 +4,7 @@ Check prices and availability for a dedicated Mac mini or Mac Studio in Prague, 
 
 ## Connect
 
-Connect any MCP client that supports Streamable HTTP to `https://macrental.eu/mcp`. The [public server](https://macrental.eu/.well-known/mcp.json) is read-only and requires no sign-in. Version **1.1.0** checks the full rental period and can return a separate link for a later start.
+Connect any MCP client that supports Streamable HTTP to `https://macrental.eu/mcp`. The [public server](https://macrental.eu/.well-known/mcp.json) is read-only and requires no sign-in. Version **1.1.1** checks the full rental period and can return a separate link for a later start.
 
 In Claude Code, run this command.
 
@@ -16,7 +16,7 @@ This repository contains the guide and [registry manifest](server.json) for the 
 
 ## Get an order link
 
-1. Call `list_macs` to see models, hardware specifications, prices in EUR, linked sets and SSD options. Use the customer's requirements to choose a configuration. `availabilityByDuration` and `orderUrlsByDuration` cover common rental lengths.
+1. Call `list_macs` for current daily, weekly and monthly prices in EUR before VAT, even if a directory shows only a monthly rate. Use the customer's requirements to choose a model, linked set or SSD option. `availabilityByDuration` and `orderUrlsByDuration` cover common rental lengths.
 2. Call `get_order_link` with that configuration and the requested period. For example, these arguments check five days on a Mac mini M6 with 24 GB of memory and request a Czech order form.
 
 ```json

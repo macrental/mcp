@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "eu.macrental/mac-rental",
-  "description": "Rent a dedicated Mac mini or Mac Studio by the day or month: live stock, prices, order links.",
+  "description": "Dedicated Mac cloud hosting. Get Mac mini and Mac Studio rental rates, availability and order links.",
   "title": "MacRental",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://macrental.eu/",
   "icons": [
     {
