@@ -60,4 +60,4 @@ Customers can connect to `https://macrental.eu/mcp/account` and sign in with OAu
 - [![MacRental MCP connector](https://glama.ai/mcp/connectors/eu.macrental/mac-rental/badges/score.svg)](https://glama.ai/mcp/connectors/eu.macrental/mac-rental) [Browse tools and test the server on Glama](https://glama.ai/mcp/connectors/eu.macrental/mac-rental)
 - [Briefing for agents](https://macrental.eu/llms.txt) · [Contact MacRental](mailto:hello@macrental.eu)
 
-Operated by ANOVIA Finance s.r.o. (Czech Republic). Mac, Mac Studio and Mac mini are trademarks of Apple Inc., registered in the U.S. and other countries. MacRental is an independent service and is not affiliated with, sponsored or endorsed by Apple Inc.
+Operated by Open world technologies s.r.o. (Czech Republic). Mac, Mac Studio and Mac mini are trademarks of Apple Inc., registered in the U.S. and other countries. MacRental is an independent service and is not affiliated with, sponsored or endorsed by Apple Inc.
